@@ -96,6 +96,7 @@ public class NobelService {
                             .map(metadata -> new NobelResponse.Laureate(
                                     laureate.id(),
                                     laureate.knownName(),
+                                    laureate.orgName(),
                                     laureate.motivation(),
                                     wikiUrl,
                                     metadata.imageURL() != null && !metadata.imageURL().isBlank() ? metadata.imageURL() : laureate.imageURL(),
@@ -105,6 +106,7 @@ public class NobelService {
                             .defaultIfEmpty(new NobelResponse.Laureate(
                                     laureate.id(),
                                     laureate.knownName(),
+                                    laureate.orgName(),
                                     laureate.motivation(),
                                     wikiUrl,
                                     laureate.imageURL(),
