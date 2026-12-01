@@ -13,6 +13,7 @@
           "knownName": {
             "en": "Kenzaburo Oe"
           },
+          "orgName": null,
           "motivation": {
             "en": "who with poetic force creates an imagined world, where life and myth condense to form a disconcerting picture of the human predicament today"
           },
@@ -36,6 +37,7 @@
           "knownName": {
             "en": "Alfred G. Gilman"
           },
+          "orgName": null,
           "motivation": {
             "en": "for their discovery of G-proteins and the role of these proteins in signal transduction in cells"
           },
@@ -49,6 +51,7 @@
           "knownName": {
             "en": "Martin Rodbell"
           },
+          "orgName": null,
           "motivation": {
             "en": "for their discovery of G-proteins and the role of these proteins in signal transduction in cells"
           },
@@ -72,6 +75,7 @@
           "knownName": {
             "en": "Clifford G. Shull"
           },
+          "orgName": null,
           "motivation": {
             "en": "for the development of the neutron diffraction technique"
           },
@@ -85,6 +89,7 @@
           "knownName": {
             "en": "Bertram N. Brockhouse"
           },
+          "orgName": null,
           "motivation": {
             "en": "for the development of neutron spectroscopy"
           },
