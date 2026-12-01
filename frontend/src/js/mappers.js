@@ -14,7 +14,7 @@ export function toNobelPrizes(nobel) {
     nobel.nobelPrizes.map((prize) => [
       prize.category.en,
       (prize.laureates ?? []).map((l) => ({
-        name: l.knownName?.en,
+        name: l.knownName?.en ?? l.orgName?.en,
         motivation: l.motivation?.en,
         image: l.imageURL ?? "",
       })),

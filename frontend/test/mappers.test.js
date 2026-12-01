@@ -48,6 +48,14 @@ test("toNobelPrizes keeps a laureate with no known name", () => {
   assert.equal(prizes[input.nobelPrizes[0].category.en][0].name, undefined);
 });
 
+test("toNobelPrizes names a laureate with no known name by its organisation", () => {
+  const input = structuredClone(nobel);
+  const laureate = input.nobelPrizes[0].laureates[0];
+  laureate.knownName = null; // how the Java backend writes a laureate with no known name
+  laureate.orgName = { en: "World Food Programme" }; // the 2020 Peace laureate (id 994) as the backend returns it
+  assert.equal(toNobelPrizes(input)[input.nobelPrizes[0].category.en][0].name, "World Food Programme");
+});
+
 test("toNobelPrizes keeps a prize with no laureates as an empty category", () => {
   const input = structuredClone(nobel);
   delete input.nobelPrizes[0].laureates;

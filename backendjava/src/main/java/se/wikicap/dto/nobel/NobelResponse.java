@@ -21,6 +21,7 @@ public record NobelResponse(
     public record Laureate(
             @JsonProperty("id") String id,
             @JsonProperty("knownName") LocalizedString knownName,
+            LocalizedString orgName,
             LocalizedString motivation,
             String wikiURL,
             String imageURL,
